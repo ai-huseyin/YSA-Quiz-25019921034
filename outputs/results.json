@@ -1,0 +1,64 @@
+{
+  "model": {
+    "architecture": "Flatten(784) -> [256 -> 128 -> 64] (ReLU + BatchNorm1d + Dropout(0.2)) -> Linear(10)",
+    "total_parameters": 243658,
+    "trainable_parameters": 243658
+  },
+  "hyperparameters": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "epochs": 5,
+    "batch_size": 64,
+    "loss_function": "CrossEntropyLoss",
+    "seed": 42
+  },
+  "training_history": {
+    "train_loss": [
+      0.305095,
+      0.164906,
+      0.140323,
+      0.121217,
+      0.109489
+    ],
+    "train_acc": [
+      91.4283,
+      95.0517,
+      95.745,
+      96.29,
+      96.6717
+    ]
+  },
+  "test_metrics": {
+    "test_loss": 0.071789,
+    "test_accuracy": 97.75,
+    "correct_predictions": 9775,
+    "total_samples": 10000
+  },
+  "top_confusions": [
+    {
+      "true": 4,
+      "predicted": 9,
+      "count": 14
+    },
+    {
+      "true": 2,
+      "predicted": 7,
+      "count": 13
+    },
+    {
+      "true": 9,
+      "predicted": 4,
+      "count": 10
+    },
+    {
+      "true": 6,
+      "predicted": 5,
+      "count": 9
+    },
+    {
+      "true": 6,
+      "predicted": 4,
+      "count": 8
+    }
+  ]
+}
